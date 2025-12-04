@@ -333,7 +333,7 @@ export default function AgentDetailPage({
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900">Agent Not Found</h1>
             <p className="mt-4 text-lg text-gray-600">
-              The agent you're looking for doesn't exist.
+              The agent you&apos;re looking for doesn&apos;t exist.
             </p>
             <Link
               href="/leaderboard"
